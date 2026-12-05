@@ -21,8 +21,8 @@
 | **Embedded** | STM32 (CubeIDE) · Raspberry Pi Pico 2 W (Pico SDK) · Pololu Zumo 2040 · ESP32 / ESP8266 · FreeRTOS · embedded Linux |
 | **Communication** | CAN (MCP2515, J1939) · I2C · UART · MQTT · Wi-Fi/UDP |
 | **Hardware** | KiCad · Flux AI · Quartus Prime (FPGA) |
-| **Control & simulation** | MATLAB / Simulink · PID tuning · ROS 2 |
-| **Data** | InfluxDB · Grafana · Node.js · MySQL |
+| **Control & simulation** | PID tuning · Regulated Pure Pursuit (path following) · MATLAB / Simulink · ROS 2 |
+| **Vision & data** | OpenCV · ArUco tracking · InfluxDB · Grafana · Node.js · MySQL |
 
 ---
 
@@ -33,8 +33,8 @@ Autonomous robot navigation over CAN. A ceiling camera tracks an ArUco marker to
 `C` `Pico SDK` `CAN` `KiCad` `control`
 
 ### [Tractor_freeRTOS](https://github.com/Modios10/Tractor_freeRTOS)
-Real-time task scheduling on an STM32 Nucleo-F103RB with FreeRTOS and Rate Monotonic analysis: sensor inputs, motor control and USART telemetry.
-`C` `STM32` `FreeRTOS` `RTOS`
+Tractor control and telemetry system. An STM32 Nucleo-F103RB runs FreeRTOS tasks (scheduled with Rate Monotonic analysis) for sensor inputs, motor control and USART telemetry. A Raspberry Pi monitors the driver's face with OpenCV and streams real-time RPM, speed, acceleration, gear and driver state over MQTT to an InfluxDB + Grafana dashboard.
+`C` `STM32` `FreeRTOS` `OpenCV` `MQTT` `Grafana`
 
 ### [Seguidor_de_linea](https://github.com/Modios10/Seguidor_de_linea) — 🏆 LARC finalist
 ESP32 line-following robot with PID control. Finalist in the TIR Line Follower category at the Latin American Robotics Competition (LARC) 2025.
@@ -45,7 +45,6 @@ FPGA + Unity integration: a 2D farming game ("Super Tractor Bros") controlled by
 `C#` `Unity` `FPGA` `PCB`
 
 ### Also built
-- **Tractor telemetry dashboard**: MQTT → InfluxDB → Grafana, tracking real-time RPM, speed, acceleration, gear and driver state on a Raspberry Pi
 - **IoT Smart Trash Can**: ESP8266 with 5 sensors, 5 actuators, OLED display, Node.js API and MySQL
 - **Thermal control system**: real-time PID tuning, compared using ISE / IAE / ITAE indices
 
@@ -53,4 +52,5 @@ FPGA + Unity integration: a 2D farming game ("Super Tractor Bros") controlled by
 
 ## 📫 Contact
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis%20Moran%20Montejo-0A66C2?logo=linkedin)](https://www.linkedin.com/in/luis-moran-montejo-6098342b1/)  
 ✉️ luismomo2016@gmail.com
