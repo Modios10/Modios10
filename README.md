@@ -45,8 +45,9 @@ FPGA + Unity integration: a 2D farming game ("Super Tractor Bros") controlled by
 `C#` `Unity` `FPGA` `PCB`
 
 ### Also built
-- **IoT Smart Trash Can**: ESP8266 with 5 sensors, 5 actuators, OLED display, Node.js API and MySQL
 - **Thermal control system**: real-time PID tuning, compared using ISE / IAE / ITAE indices
+- **IoT Smart Trash Can**: ESP8266 with 5 sensors, 5 actuators, OLED display, Node.js API and MySQL
+
 
 ---
 
