@@ -19,7 +19,7 @@
 |---|---|
 | **Languages** | C · C++ · Python · MicroPython · VHDL · ARM/LEGv8 assembly · C# |
 | **Embedded** | STM32 (CubeIDE) · Raspberry Pi Pico 2 W (Pico SDK) · Pololu Zumo 2040 · ESP32 / ESP8266 · FreeRTOS · embedded Linux |
-| **Communication** | CAN (MCP2515, J1939) · I2C · UART · MQTT · Wi-Fi/UDP |
+| **Communication** | CAN (MCP2515, J1939) · I2C · SPI · UART · MQTT · Wi-Fi/UDP |
 | **Hardware** | KiCad · Flux AI · Quartus Prime (FPGA) |
 | **Control & simulation** | PID tuning · Regulated Pure Pursuit (path following) · MATLAB / Simulink · ROS 2 |
 | **Vision & data** | OpenCV · ArUco tracking · InfluxDB · Grafana · Node.js · MySQL |
